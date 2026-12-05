@@ -1,20 +1,49 @@
-<h1 align="center">Hi 👋, I'm Matin</h1>
-<h3 align="center">A passionate frontend developer from Iran</h3>
+# Matin Esmaeilzadeh
 
-- 🔭 I’m currently working on **learning JavaScript and python and improving my coding skills.**
+### Mechanical Engineering Student | Software Developer
 
-- 👯 I’m looking to collaborate on **JavaScript projects.**
+I'm a Mechanical Engineering student with a strong interest in software development, programming, and machine learning.
 
-- 🤝 I’m looking for help with **learning advanced JavaScript concepts.**
+I enjoy building software projects, exploring new technologies, and solving real-world problems through code. I'm particularly interested in Python, web development, and data-driven solutions.
 
-- 📫 How to reach me **mmatinesmaeilzadeh2006@gmail.com**
+I'm continuously learning, experimenting with new tools, and improving my technical skills through hands-on projects.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/matin4071" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="matin4071" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/in/matin-esmaeilzadeh-5639043b1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="in/matin-esmaeilzadeh-5639043b1" height="30" width="40" /></a>
-<a href="https://instagram.com/matin____4071" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="matin____4071" height="30" width="40" /></a>
-</p>
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+### Tech Stack
+
+**Programming Languages & Web Development**
+
+![My Skills](https://skillicons.dev/icons?i=python,js,html,css,tailwind)
+
+**Data Science & Machine Learning**
+
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+
+**Tools & Development Environment**
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode)
+
+---
+
+### Featured Projects
+
+**[Bank Customer Churn Prediction](https://github.com/matinesmaeilzadeh/Bank-Customer-Churn-Prediction)**
+
+A machine learning project focused on predicting customer churn in the banking sector. The project explores customer data and applies predictive modeling techniques to identify customers who may leave the bank.
+
+---
+
+### Currently Learning
+
+- Improving JavaScript and web development skills
+- Exploring software architecture and backend development
+- Deepening my knowledge of Machine Learning
+- Building practical and real-world software projects
+
+---
+
+*Always learning. Always building.*
