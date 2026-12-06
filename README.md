@@ -31,6 +31,10 @@ I'm continuously learning, experimenting with new tools, and improving my techni
 
 ### Featured Projects
 
+**[Amazon Sales Analysis](https://github.com/mohammadaminheidary/amazon-sales-analysis)**
+
+Data analysis project focused on exploring sales data, identifying patterns, and extracting meaningful business insights.
+
 **[Bank Customer Churn Prediction](https://github.com/matinesmaeilzadeh/Bank-Customer-Churn-Prediction)**
 
 A machine learning project focused on predicting customer churn in the banking sector. The project explores customer data and applies predictive modeling techniques to identify customers who may leave the bank.
