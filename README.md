@@ -35,7 +35,7 @@ I'm continuously learning, experimenting with new tools, and improving my techni
 
 Data analysis project focused on exploring sales data, identifying patterns, and extracting meaningful business insights.
 
-**[Bank Customer Churn Prediction](https://github.com/matinesmaeilzadeh/Bank-Customer-Churn-Prediction)**
+**[Bank Customer Churn Prediction](https://github.com/matinesmaeilzadeh/bank-customer-churn)**
 
 A machine learning project focused on predicting customer churn in the banking sector. The project explores customer data and applies predictive modeling techniques to identify customers who may leave the bank.
 
